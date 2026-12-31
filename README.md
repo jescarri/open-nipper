@@ -4,6 +4,10 @@ A multi-channel AI gateway that routes messages between messaging channels (What
 
 ![Open-Nipper](open-nipper.png)
 
+## Blog post
+
+- [Open-Nipper: a WhatsApp AI agent that runs on local models](https://jesus.identitylabs.mx/blog/open-nipper/): how it loads only the tools each message needs, and what I would change.
+
 ## Why Open-Nipper
 
 - **Local AI First:** Designed to run within the constraints of Local AI — small context windows, limited tool-calling ability, and token-sensitive models like GPT-OSS and Qwen3.
